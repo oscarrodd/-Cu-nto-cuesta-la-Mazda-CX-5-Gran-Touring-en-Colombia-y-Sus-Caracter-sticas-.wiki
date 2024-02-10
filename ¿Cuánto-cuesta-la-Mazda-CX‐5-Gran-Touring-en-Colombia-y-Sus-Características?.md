@@ -1,0 +1,3 @@
+Descubre el lujo y desempeño con la[ Mazda CX-5 Gran Touring](https://mazkomazda.com/nueva-mazda-cx-5/), disponible en Colombia. Con un precio que refleja su calidad, esta SUV ofrece un equilibrio perfecto entre elegancia y potencia. 
+Su motor SKYACTIV®-G brinda una experiencia de conducción dinámica, mientras que el interior de lujo ofrece comodidad y tecnología de vanguardia. Con características como asientos de cuero premium, sistema de sonido Bose® y tecnología de seguridad i-ACTIVSENSE®, la [CX-5 Gran Touring](https://mazkomazda.com/blog/) redefine el estándar de los SUV en Colombia. Experimenta el lujo que mereces con Mazda.
+our page: https://mazkomazda.com/blog/
